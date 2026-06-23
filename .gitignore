@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Streamlit cache
+.streamlit/
+
+# Pickle / runtime state
+shared_state.pkl
+
+# Logs
+events_log.csv
+
+# OS files
+.DS_Store
+
+# IDE
+.vscode/
